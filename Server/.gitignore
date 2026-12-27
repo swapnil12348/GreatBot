@@ -1,0 +1,23 @@
+# Dependencies & build output
+node_modules/
+dist/
+build/
+
+# Secrets & local config
+.env
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Exceptions (negation)
+*.log
+!important.log
+
