@@ -18,3 +18,6 @@ export async function logout(req,res){
 }
 
 // Return the currentlt logged-in user's function
+export async function me(req,res){
+    
+}
